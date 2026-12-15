@@ -1,2 +1,9 @@
 fastapi
 uvicorn
+sqlalchemy
+pyodbc
+passlib[argon2]
+python-jose[cryptography]
+python-multipart
+pydantic[email]
+
