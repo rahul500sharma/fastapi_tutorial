@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic
+sqlalchemy
+pyodbc
+python-jose[cryptography]
+passlib[argon2]
+email-validator
+python-multipart
